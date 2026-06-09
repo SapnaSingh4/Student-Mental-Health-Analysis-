@@ -44,7 +44,9 @@ This project presents a visually interactive dashboard that helps in understandi
 ---
 
 ## 📸 Dashboard Preview
-*(Add screenshots here for better presentation)*
+*<img width="1275" height="767" alt="Screenshot 2026-06-09 110511" src="https://github.com/user-attachments/assets/a933609c-cbfa-4460-a215-d1ab96db4f97" />
+
+*
 
 ---
 
