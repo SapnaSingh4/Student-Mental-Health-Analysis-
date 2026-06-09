@@ -66,8 +66,8 @@ This project presents a visually interactive dashboard that helps in understandi
 ---
 
 ## 👩‍💻 Author
-**Janhavi Sawant**  
-GitHub: https://github.com/janhavisawant03  
+**Sapna Singh**  
+GitHub: https://github.com/Sapnasingh4 
 
 ---
 
